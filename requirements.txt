@@ -1,0 +1,16 @@
+# Core Libraries
+numpy
+pandas
+matplotlib
+seaborn
+
+# Machine Learning Models
+scikit-learn
+xgboost
+
+# Jupyter Environment
+jupyter
+ipykernel
+
+# Optional (for visualization and report generation)
+notebook
